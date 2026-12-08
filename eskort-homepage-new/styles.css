@@ -49,7 +49,7 @@
   --blue: #d9f0ff;
   --mustard: #a18418;
   --red: #ad1720;
-  --cta-red: #DC2626;
+  --cta-red: #dc2626;
   --white: #fff;
   --container: 1180px;
   --gutter: clamp(20px, 4vw, 48px);
@@ -154,7 +154,7 @@ button {
   top: 0;
   height: var(--header-height);
   color: var(--white);
-  background: #1A1A1A;
+  background: #1a1a1a;
 }
 
 .site-header::after {
@@ -164,7 +164,8 @@ button {
   bottom: calc(var(--grunge-overlap) * -1);
   left: 0;
   height: var(--grunge-depth);
-  background: url("images1/deco/bg-grundge-black-after.svg") center bottom / cover no-repeat;
+  background: url("images1/deco/bg-grundge-black-after.svg") center bottom /
+    cover no-repeat;
   content: "";
   pointer-events: none;
 }
@@ -195,7 +196,7 @@ button {
   color: var(--white);
   font-size: 11px;
   font-weight: 600;
-  text-underline-offset: 3px;
+  text-decoration: none;
 }
 
 .store-link img {
@@ -215,7 +216,7 @@ button {
   padding-block: 22px;
   text-decoration: none;
   white-space: nowrap;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
 }
 
@@ -303,7 +304,9 @@ button {
   height: 2px;
   display: block;
   background: var(--white);
-  transition: transform 180ms ease, opacity 180ms ease;
+  transition:
+    transform 180ms ease,
+    opacity 180ms ease;
 }
 
 .menu-toggle[aria-expanded="true"] span:first-child {
@@ -391,7 +394,12 @@ button {
 }
 
 .hero-shade {
-  background: linear-gradient(90deg, rgb(0 0 0 / 78%) 0%, rgb(0 0 0 / 46%) 45%, rgb(0 0 0 / 8%) 80%);
+  background: linear-gradient(
+    90deg,
+    rgb(0 0 0 / 78%) 0%,
+    rgb(0 0 0 / 46%) 45%,
+    rgb(0 0 0 / 8%) 80%
+  );
 }
 
 .hero-inner {
@@ -417,14 +425,14 @@ button {
   border-radius: 100px;
   font-size: 10px;
   font-weight: 700;
-  letter-spacing: .04em;
+  letter-spacing: 0.04em;
 }
 
 .hero h1,
 .section-title,
 .story-copy h2 {
   margin: 0;
-  line-height: .82;
+  line-height: 0.82;
   text-transform: uppercase;
 }
 
@@ -435,7 +443,7 @@ button {
   font-family: Gobold, Impact, sans-serif;
   font-size: clamp(44px, 5.4vw, 78px);
   font-weight: 700;
-  letter-spacing: .01em;
+  letter-spacing: 0.01em;
 }
 
 .hero h1 em,
@@ -449,8 +457,8 @@ button {
   font-size: clamp(57px, 6.5vw, 94px);
   font-style: normal;
   font-weight: 400;
-  letter-spacing: .02em;
-  line-height: .9;
+  letter-spacing: 0.02em;
+  line-height: 0.9;
 }
 
 .title-squiggle {
@@ -484,9 +492,12 @@ button {
   text-transform: uppercase;
   font-size: 11px;
   font-weight: 700;
-  letter-spacing: .035em;
+  letter-spacing: 0.035em;
   cursor: pointer;
-  transition: transform 160ms ease, background-color 160ms ease, color 160ms ease;
+  transition:
+    transform 160ms ease,
+    background-color 160ms ease,
+    color 160ms ease;
 }
 
 .button:hover {
@@ -549,7 +560,7 @@ button {
 }
 
 .button-red.button-cta::after {
-  background-image: url('images1/icons/btn-arrow-light.svg');
+  background-image: url("images1/icons/btn-arrow-light.svg");
 }
 
 /* Split-font label for the hero CAV ISKHAFTIN CTA */
@@ -578,7 +589,7 @@ button {
 .cta-split-label {
   display: inline-flex;
   align-items: baseline;
-  gap: .3em;
+  gap: 0.3em;
   line-height: 1;
   white-space: nowrap;
 }
@@ -592,7 +603,7 @@ button {
   font-family: Spaza, Caveat, "Permanent Marker", cursive;
   font-size: 1.45em;
   font-weight: 400;
-  letter-spacing: .02em;
+  letter-spacing: 0.02em;
 }
 
 @media (max-width: 640px) {
@@ -602,7 +613,7 @@ button {
   }
 
   .cta-split-label {
-    gap: .25em;
+    gap: 0.25em;
   }
 }
 
@@ -645,7 +656,7 @@ button {
   position: relative;
   margin-top: -20px;
   padding: 40px 0 65px;
-  background-color: #1A1A1A;
+  background-color: #1a1a1a;
 }
 
 .categories::before {
@@ -655,7 +666,8 @@ button {
   right: 0;
   left: 0;
   height: var(--grunge-depth);
-  background: url("images1/deco/bg-grundge-black-before.svg") center / 100% 100% no-repeat;
+  background: url("images1/deco/bg-grundge-black-before.svg") center / 100% 100%
+    no-repeat;
   content: "";
   pointer-events: none;
 }
@@ -673,7 +685,7 @@ button {
 }
 
 .categories .section-title em {
-  color: #FFEDAC;
+  color: #ffedac;
 }
 
 .section-title.centered {
@@ -749,7 +761,7 @@ button {
   display: block;
   font-family: Gobold, Impact, sans-serif;
   font-size: 19px;
-  letter-spacing: .04em;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 
@@ -773,7 +785,10 @@ button {
   background: transparent;
   font-size: 22px;
   cursor: pointer;
-  transition: color 160ms ease, background-color 160ms ease, transform 160ms ease;
+  transition:
+    color 160ms ease,
+    background-color 160ms ease,
+    transform 160ms ease;
 }
 
 .carousel-control:hover {
@@ -835,17 +850,17 @@ button {
   background: var(--yellow);
 }
 
-.category-shell>.carousel-control {
+.category-shell > .carousel-control {
   position: absolute;
   z-index: 2;
   top: 62px;
 }
 
-.category-shell>.prev {
+.category-shell > .prev {
   left: -58px;
 }
 
-.category-shell>.next {
+.category-shell > .next {
   right: -58px;
 }
 
@@ -855,12 +870,10 @@ button {
   min-height: 64px;
   max-height: 64px;
   overflow: hidden;
-
 }
 
 .sticker-marquee-first {
   z-index: 1;
-
 }
 
 .sticker-marquee:not(.sticker-marquee-first) {
@@ -876,7 +889,7 @@ button {
 .rib-marquee-stack {
   position: relative;
   z-index: 3;
-  background: #FCF9F1;
+  background: #fcf9f1;
 }
 
 .marquee-grunge {
@@ -1026,8 +1039,8 @@ button {
 
 .specials-intro .section-title em {
   margin-top: 12px;
-  color: #DC2626;
-  line-height: .82;
+  color: #dc2626;
+  line-height: 0.82;
 }
 
 .specials-intro .section-title {
@@ -1035,30 +1048,32 @@ button {
 }
 
 .specials-intro .section-title span {
-  line-height: .9;
+  line-height: 0.9;
 }
 
-.section-intro>p {
+.section-intro > p {
   margin: 0 0 22px;
   font-size: 12px;
 }
 
-.specials-intro>p {
+.specials-intro > p {
   font-size: clamp(14px, 0.833vw, 16px);
-  font-family: "Montserrat Medium", "HelveticaNeue-Light", "Helvetica Neue Light", "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-family:
+    "Montserrat Medium", "HelveticaNeue-Light", "Helvetica Neue Light",
+    "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
   font-weight: 500;
   line-height: 142.857%;
 }
 
 .specials-intro .button {
-  background: #DC2626;
+  background: #dc2626;
 }
 
 .specials-intro .button:hover {
-  background: #B91C1C;
+  background: #b91c1c;
 }
 
-.favourites-intro>p {
+.favourites-intro > p {
   font-size: clamp(14px, 0.833vw, 16px);
   font-family: \"Montserrat Medium\", HelveticaNeue-Light, \"Helvetica Neue Light\", \"Helvetica Neue\", Helvetica, Arial, \"Lucida Grande\", sans-serif;
   font-weight: 500;
@@ -1264,7 +1279,7 @@ button {
   position: relative;
   min-height: clamp(380px, 34vw, 500px);
   overflow: hidden;
-  background: #9D1A20;
+  background: #9d1a20;
 }
 
 .rib-rack-grunge-before {
@@ -1274,7 +1289,8 @@ button {
   height: var(--grunge-depth);
   margin-top: calc(var(--grunge-overlap) * -1);
   margin-bottom: calc((var(--grunge-depth) - var(--grunge-overlap)) * -1);
-  background: url("images1/deco/bg-grundge-red-before.svg") center / 100% 100% no-repeat;
+  background: url("images1/deco/bg-grundge-red-before.svg") center / 100% 100%
+    no-repeat;
   pointer-events: none;
 }
 
@@ -1356,7 +1372,8 @@ button {
   height: 34px;
   padding: 0;
   border: 0;
-  background: url("images1/icons/btn-arrow-light.svg") center / contain no-repeat transparent;
+  background: url("images1/icons/btn-arrow-light.svg") center / contain
+    no-repeat transparent;
   box-shadow: none;
   cursor: pointer;
 }
@@ -1379,7 +1396,7 @@ button {
   min-height: 500px;
   overflow: hidden;
   color: var(--white);
-  background: #977A1D;
+  background: #977a1d;
 }
 
 .quality-food {
@@ -1415,12 +1432,13 @@ button {
 }
 
 .quality-copy .section-title em {
-  color: #FFEDAC;
+  color: #ffedac;
 }
 
 .recipes {
   padding-top: calc(var(--section-space) + 10px);
-  background: #1A1A1A url("images1/deco/bg-stickers.png") center / cover no-repeat;
+  background: #1a1a1a url("images1/deco/bg-stickers.png") center / cover
+    no-repeat;
 }
 
 .recipes {
@@ -1428,16 +1446,18 @@ button {
   background-size: clamp(520px, 60vw, 900px) auto;
 }
 
-.recipes-intro>p {
+.recipes-intro > p {
   color: #c8c8c8;
   font-size: clamp(14px, 0.833vw, 16px);
-  font-family: "Montserrat Medium", "HelveticaNeue-Light", "Helvetica Neue Light", "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-family:
+    "Montserrat Medium", "HelveticaNeue-Light", "Helvetica Neue Light",
+    "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
   font-weight: 500;
   line-height: 142.857%;
 }
 
 .recipes-intro .section-title em {
-  color: #FFEDAC;
+  color: #ffedac;
 }
 
 .serving-icon {
@@ -1501,7 +1521,18 @@ button {
   height: 12px;
   display: block;
   background: currentColor;
-  clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 56%, 79% 92%, 50% 70%, 21% 92%, 32% 56%, 2% 35%, 39% 35%);
+  clip-path: polygon(
+    50% 0%,
+    61% 35%,
+    98% 35%,
+    68% 56%,
+    79% 92%,
+    50% 70%,
+    21% 92%,
+    32% 56%,
+    2% 35%,
+    39% 35%
+  );
 }
 
 .recipe-card h3 {
@@ -1512,7 +1543,7 @@ button {
   text-transform: uppercase;
 }
 
-.recipe-card>a {
+.recipe-card > a {
   color: var(--white);
   text-underline-offset: 4px;
   text-transform: uppercase;
@@ -1523,7 +1554,7 @@ button {
 .heritage {
   position: relative;
   padding-block: var(--section-space);
-  background: #FCF9F1;
+  background: #fcf9f1;
 }
 
 .heritage-grid {
@@ -1540,8 +1571,8 @@ button {
   color: var(--white);
 }
 
-.story-card>img,
-.story-card>video,
+.story-card > img,
+.story-card > video,
 .story-shade {
   position: absolute;
   inset: 0;
@@ -1549,19 +1580,24 @@ button {
   height: 100%;
 }
 
-.story-card>img,
-.story-card>video {
+.story-card > img,
+.story-card > video {
   object-fit: cover;
   transition: transform 400ms ease;
 }
 
-.story-card:hover>img,
-.story-card:hover>video {
+.story-card:hover > img,
+.story-card:hover > video {
   transform: scale(1.025);
 }
 
 .story-shade {
-  background: linear-gradient(0deg, rgb(0 0 0 / 86%) 0%, rgb(0 0 0 / 34%) 72%, rgb(0 0 0 / 8%) 100%);
+  background: linear-gradient(
+    0deg,
+    rgb(0 0 0 / 86%) 0%,
+    rgb(0 0 0 / 34%) 72%,
+    rgb(0 0 0 / 8%) 100%
+  );
 }
 
 .story-copy {
@@ -1581,7 +1617,6 @@ button {
   font-size: clamp(34px, 3.2vw, 48px);
   margin-top: 20px;
   margin-bottom: 10px;
-
 }
 
 .story-copy h2 em {
@@ -1599,7 +1634,9 @@ button {
 .story-copy p {
   max-width: 470px;
   margin: 16px 0 20px;
-  font-family: "Montserrat Medium", HelveticaNeue-Light, "Helvetica Neue Light", "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-family:
+    "Montserrat Medium", HelveticaNeue-Light, "Helvetica Neue Light",
+    "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
   font-size: clamp(14px, 0.833vw, 16px);
   font-weight: 500;
   line-height: 142.857%;
@@ -1672,7 +1709,8 @@ button {
   right: -2px;
   left: -2px;
   height: var(--grunge-depth);
-  background: url("images1/deco/bg-grundge-green-before.svg") center / 100% 100% no-repeat;
+  background: url("images1/deco/bg-grundge-green-before.svg") center / 100% 100%
+    no-repeat;
   content: "";
   pointer-events: none;
 }
@@ -1699,7 +1737,7 @@ button {
 }
 
 #store-title em {
-  color: #A4F3C1;
+  color: #a4f3c1;
 }
 
 .anim-block #pig,
@@ -1736,12 +1774,11 @@ button {
 }
 
 .anim-block #pig circle {
-  fill: #A4F3C1;
-  stroke: #A4F3C1 !important;
+  fill: #a4f3c1;
+  stroke: #a4f3c1 !important;
 }
 
 @keyframes locator-pig-light {
-
   0%,
   18%,
   88%,
@@ -1752,13 +1789,12 @@ button {
 
   28%,
   78% {
-    opacity: .22;
+    opacity: 0.22;
     filter: drop-shadow(0 0 0 rgb(164 243 193 / 0%));
   }
 }
 
 @keyframes locator-location-light {
-
   0%,
   38%,
   88%,
@@ -1769,13 +1805,12 @@ button {
 
   48%,
   78% {
-    opacity: .22;
+    opacity: 0.22;
     filter: drop-shadow(0 0 0 rgb(164 243 193 / 0%));
   }
 }
 
 @keyframes locator-serving-light {
-
   0%,
   58%,
   88%,
@@ -1786,7 +1821,7 @@ button {
 
   68%,
   78% {
-    opacity: .22;
+    opacity: 0.22;
     filter: drop-shadow(0 0 0 rgb(164 243 193 / 0%));
   }
 }
@@ -1817,7 +1852,8 @@ button {
   width: 15px;
   height: 25px;
   flex: 0 0 auto;
-  background: url("images1/icons/btn-arrow-light.svg") center / contain no-repeat;
+  background: url("images1/icons/btn-arrow-light.svg") center / contain
+    no-repeat;
   content: "";
 }
 
@@ -1827,7 +1863,7 @@ button {
   padding: 75px 0 25px;
   overflow: visible;
   color: var(--white);
-  background: #1A1A1A;
+  background: #1a1a1a;
 }
 
 .site-footer::before {
@@ -1837,7 +1873,8 @@ button {
   right: -2px;
   left: -2px;
   height: var(--grunge-depth);
-  background: url("images1/deco/bg-grundge-black-before.svg") center / 100% 100% no-repeat;
+  background: url("images1/deco/bg-grundge-black-before.svg") center / 100% 100%
+    no-repeat;
   content: "";
   pointer-events: none;
 }
@@ -1859,11 +1896,11 @@ button {
   height: auto;
   max-width: none;
   justify-self: center;
-  opacity: .35;
+  opacity: 0.35;
 }
 
 .footer-outline:nth-child(2) {
-  opacity: .16;
+  opacity: 0.16;
 }
 
 .footer-pig {
@@ -1920,8 +1957,22 @@ button {
   border: 2px solid currentColor;
   border-radius: 2px;
   background:
-    linear-gradient(34deg, transparent 47%, currentColor 49%, currentColor 54%, transparent 56%) left / 50% 100% no-repeat,
-    linear-gradient(-34deg, transparent 47%, currentColor 49%, currentColor 54%, transparent 56%) right / 50% 100% no-repeat;
+    linear-gradient(
+        34deg,
+        transparent 47%,
+        currentColor 49%,
+        currentColor 54%,
+        transparent 56%
+      )
+      left / 50% 100% no-repeat,
+    linear-gradient(
+        -34deg,
+        transparent 47%,
+        currentColor 49%,
+        currentColor 54%,
+        transparent 56%
+      )
+      right / 50% 100% no-repeat;
   content: "";
 }
 
@@ -1930,7 +1981,7 @@ button {
   font-family: Gobold, Impact, sans-serif;
   font-size: 27px;
   line-height: 1;
-  letter-spacing: .04em;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 
@@ -2024,7 +2075,9 @@ button {
   place-items: center;
   border: 1px solid rgb(255 255 255 / 28%);
   border-radius: 50%;
-  transition: border-color 160ms ease, background-color 160ms ease;
+  transition:
+    border-color 160ms ease,
+    background-color 160ms ease;
 }
 
 .socials a:hover {
@@ -2047,7 +2100,7 @@ button {
 }
 
 .rough-black {
-  background-color: #1A1A1A !important;
+  background-color: #1a1a1a !important;
 }
 
 .rough-black::before,
@@ -2138,11 +2191,11 @@ button {
     padding-inline: 48px;
   }
 
-  .category-shell>.prev {
+  .category-shell > .prev {
     left: 0;
   }
 
-  .category-shell>.next {
+  .category-shell > .next {
     right: 0;
   }
 
@@ -2162,7 +2215,7 @@ button {
   }
 
   .desktop-nav a {
-    font-size: 10px;
+    font-size: 12px;
   }
 
   .store-link {
@@ -2328,7 +2381,11 @@ button {
   }
 
   .hero-shade {
-    background: linear-gradient(0deg, rgb(0 0 0 / 78%) 0%, rgb(0 0 0 / 38%) 100%);
+    background: linear-gradient(
+      0deg,
+      rgb(0 0 0 / 78%) 0%,
+      rgb(0 0 0 / 38%) 100%
+    );
   }
 
   .hero-inner {
@@ -2397,16 +2454,16 @@ button {
     min-width: 64%;
   }
 
-  .category-shell>.carousel-control {
+  .category-shell > .carousel-control {
     top: auto;
     bottom: -58px;
   }
 
-  .category-shell>.prev {
+  .category-shell > .prev {
     left: calc(50% - 56px);
   }
 
-  .category-shell>.next {
+  .category-shell > .next {
     right: calc(50% - 56px);
   }
 
@@ -2683,8 +2740,8 @@ button {
   *::before,
   *::after {
     scroll-behavior: auto !important;
-    transition-duration: .01ms !important;
-    animation-duration: .01ms !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
   }
 
@@ -2693,7 +2750,8 @@ button {
   }
 
   .hero {
-    background: #252621 url("images1/banner-desktop-image.png") center / cover no-repeat;
+    background: #252621 url("images1/banner-desktop-image.png") center / cover
+      no-repeat;
   }
 
   .marquee-track {
@@ -2710,17 +2768,19 @@ button {
 }
 
 .specials {
-  background: #D6EEFF;
-}
-
-.category-marquee-stack::after {
-  content: '';
-  background: url('images1/deco/bg-grundge-biege-after.svg?v=4') center / 100% 100% no-repeat;
+  background: #d6eeff;
 }
 
 .category-marquee-stack::after {
   content: "";
-  background: url("images1/deco/bg-grundge-biege-after.svg") center / 100% 100% no-repeat;
+  background: url("images1/deco/bg-grundge-biege-after.svg?v=4") center / 100%
+    100% no-repeat;
+}
+
+.category-marquee-stack::after {
+  content: "";
+  background: url("images1/deco/bg-grundge-biege-after.svg") center / 100% 100%
+    no-repeat;
 }
 
 .category-marquee-stack::after {
@@ -2731,7 +2791,8 @@ button {
   left: 0;
   width: 100%;
   height: 28px;
-  background: url("images1/deco/bg-grundge-biege-after.svg") center / 100% 100% no-repeat;
+  background: url("images1/deco/bg-grundge-biege-after.svg") center / 100% 100%
+    no-repeat;
   pointer-events: none;
 }
 
@@ -2763,7 +2824,9 @@ button {
   inset: 0;
   opacity: 0;
   visibility: hidden;
-  transition: opacity 500ms ease, visibility 500ms ease;
+  transition:
+    opacity 500ms ease,
+    visibility 500ms ease;
 }
 
 .hero-slide.active {
@@ -2792,7 +2855,7 @@ button {
   display: flex;
   align-items: center;
   gap: clamp(12px, 1.5vw, 24px);
-  color: #FFEDAC;
+  color: #ffedac;
 }
 
 .hero h1 em b {
@@ -2800,15 +2863,33 @@ button {
   font: inherit;
 }
 
+.hero h1 span {
+  font-size: clamp(28px, 3.5vw, 54px);
+  white-space: nowrap;
+}
+
+/* "Proudly Local" on the standalone homepage: slightly smaller than the shared script size */
+.hero h1.hero-title-compact em {
+  font-size: clamp(50px, 5.7vw, 82px);
+}
+
+/* "Serious About Flavour" on the standalone homepage: larger, with a gap above "Proudly Local" */
+.hero h1.hero-title-compact span {
+  margin-bottom: clamp(8px, 0.9vw, 14px);
+  font-size: clamp(34px, 4.2vw, 62px);
+}
+
 .hero .title-squiggle {
-  width: clamp(126px, 11vw, 172px);
+  width: clamp(84px, 7.5vw, 118px);
   height: auto;
   margin: 0;
 }
 
 .hero-description {
   font-size: clamp(14px, 0.833vw, 16px);
-  font-family: "Montserrat Medium", "HelveticaNeue-Light", "Helvetica Neue Light", "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-family:
+    "Montserrat Medium", "HelveticaNeue-Light", "Helvetica Neue Light",
+    "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
   font-weight: 500;
   line-height: 142.857%;
 }
@@ -2846,8 +2927,8 @@ button {
 }
 
 .hero-playback:hover {
-  border-color: #FFEDAC;
-  color: #FFEDAC;
+  border-color: #ffedac;
+  color: #ffedac;
 }
 
 .hero-pause-icon {
@@ -2893,7 +2974,9 @@ button {
   border-radius: 4px;
   background: rgb(255 255 255 / 45%);
   cursor: pointer;
-  transition: width 180ms ease, background-color 180ms ease;
+  transition:
+    width 180ms ease,
+    background-color 180ms ease;
 }
 
 .hero-pagination button.active {
@@ -2903,7 +2986,6 @@ button {
 }
 
 @media (max-width: 800px) {
-
   .hero,
   .hero-inner {
     min-height: 650px;
@@ -2916,7 +2998,6 @@ button {
 }
 
 @media (max-width: 640px) {
-
   /*
     Mobile: size the hero to its content instead of a fixed 720px, and start
     the copy just below the header's torn edge (which overlaps the hero by
@@ -2942,8 +3023,17 @@ button {
     gap: 8px;
   }
 
+  .hero h1.hero-title-compact em {
+    font-size: clamp(51px, 15vw, 67px);
+  }
+
+  .hero h1.hero-title-compact span {
+    margin-bottom: 8px;
+    font-size: clamp(26px, 8.2vw, 38px);
+  }
+
   .hero .title-squiggle {
-    width: clamp(90px, 28vw, 126px);
+    width: clamp(64px, 20vw, 88px);
   }
 
   .hero-controls {
@@ -2967,8 +3057,12 @@ button {
     font-size: 55px;
   }
 
+  .hero h1.hero-title-compact em {
+    font-size: 48px;
+  }
+
   .hero .title-squiggle {
-    width: 88px;
+    width: 62px;
   }
 }
 
@@ -3047,7 +3141,7 @@ button {
     margin-top: 20px;
   }
 
-  .category-shell>.carousel-control {
+  .category-shell > .carousel-control {
     bottom: -52px;
   }
 
@@ -3063,7 +3157,7 @@ button {
     margin-bottom: 14px;
   }
 
-  .section-intro>p {
+  .section-intro > p {
     margin-bottom: 16px;
   }
 
@@ -3176,5 +3270,52 @@ button {
     border-top-width: 6px;
     border-bottom-width: 6px;
     border-left-width: 9px;
+  }
+}
+
+/*
+  Standalone homepage (index.html), 801px and up: the hero controls sit on the
+  same line as the CTA buttons, at the right edge of the container. The copy
+  and the controls share one grid cell. The controls align to the bottom of
+  the copy (the button row), and the 8px margin centres the 40px pause button
+  on the 56px CTA buttons. Tablet and mobile keep the absolute positioning
+  because there is no room beside the buttons there.
+*/
+@media (min-width: 801px) {
+  .hero-inner.hero-inner-inline-controls {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: center;
+  }
+
+  .hero-inner-inline-controls .hero-copy,
+  .hero-inner-inline-controls .hero-controls {
+    grid-area: 1 / 1;
+  }
+
+  .hero-inner-inline-controls .hero-controls {
+    position: static;
+    align-self: end;
+    justify-self: end;
+    margin-bottom: 8px;
+  }
+}
+
+/*
+  Standalone homepage (index.html): the hero is about 10% shorter than the
+  shared hero height. Mobile (640px and below) already sizes to its content,
+  so it is unchanged.
+*/
+@media (min-width: 801px) {
+  .hero.hero-compact,
+  .hero-compact .hero-inner {
+    min-height: clamp(530px, 42vw, 650px);
+  }
+}
+
+@media (min-width: 641px) and (max-width: 800px) {
+  .hero.hero-compact,
+  .hero-compact .hero-inner {
+    min-height: 585px;
   }
 }

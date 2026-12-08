@@ -16,6 +16,46 @@ Update this file after every meaningful implementation change.
 
 ## Completed
 
+- [x] **Standalone homepage hero title size and spacing (2026-12-08)**:
+  - [x] `eskort-homepage-new/styles.css`: "Serious About Flavour" (`.hero h1.hero-title-compact span`) is larger and has a gap below it, separating it from "Proudly Local".
+    - From 641px up: `font-size: clamp(34px, 4.2vw, 62px)` (was `clamp(28px, 3.5vw, 54px)`) and `margin-bottom: clamp(8px, 0.9vw, 14px)` (was none).
+    - At 640px and below: `font-size: clamp(26px, 8.2vw, 38px)` and `margin-bottom: 8px`. The 26px minimum keeps the line (which can't wrap, `white-space: nowrap`) inside a 320px screen.
+  - [x] The rules use the `hero-title-compact` modifier, so the React homepage (`index.tsx`) is unchanged. "Proudly Local" sizing is unchanged.
+  - [x] Verification: headless Chrome screenshots at 1440×900, 900×800 and 600×900, plus 375px and 320px iframes. The title stays on one line without clipping, the gap above "Proudly Local" is visible, and the description, CTAs and controls still fit.
+
+- [x] **Homepage header store link and nav sizing (2026-12-08)**:
+  - [x] "Centurion" (`.store-link`) no longer shows the browser's default link underline. `text-underline-offset: 3px` was replaced with `text-decoration: none`.
+  - [x] Desktop nav links (`.desktop-nav a`: Shop Online / Recipes / Stores) are larger. They are 14px above 1024px (was 12px) and 12px from 801px to 1024px (was 10px). The nav is still hidden at 800px and below.
+  - [x] Both changes are in `eskort-homepage-new/styles.css` (standalone `index.html`) and `eskort-homepage-new/header.css` (shared React `HomepageHeader`), so the two headers stay the same.
+  - [x] Verification: headless Chrome screenshots at 1440×900, 1000×800 and 820×800. "Centurion" has no underline, and the nav fits between the logo and the header icons at every width without wrapping.
+
+- [x] **Standalone homepage hero height reduction (2026-12-08)**:
+  - [x] `eskort-homepage-new/index.html`: the hero `<section>` has a new `hero-compact` modifier class.
+  - [x] `eskort-homepage-new/styles.css`: two new blocks at the end of the file make the hero about 10% shorter. Both `.hero.hero-compact` and `.hero-compact .hero-inner` are changed.
+    - From 801px up: `min-height: clamp(530px, 42vw, 650px)` (was `clamp(590px, 47vw, 720px)`).
+    - From 641px to 800px: `min-height: 585px` (was 650px).
+  - [x] At 640px and below the hero already sizes to its content, so it is unchanged. The React homepage (`index.tsx`) doesn't use the modifier class, so it keeps the shared heights.
+  - [x] Verification: headless Chrome screenshots.
+    - At 1440×900 the hero is about 605px (was about 677px).
+    - At 900×800 it is 530px (was 590px).
+    - At 750×900 it is 585px (was 650px).
+    - The copy, CTAs and controls still fit, and the inline controls stay on the CTA row from 801px up.
+
+- [x] **Standalone homepage hero controls inline with CTAs (2026-12-08)**:
+  - [x] `eskort-homepage-new/index.html`: the hero's `.hero-inner` has a new `hero-inner-inline-controls` modifier class.
+  - [x] `eskort-homepage-new/styles.css`: a new `@media (min-width: 801px)` block at the end of the file turns the modified `.hero-inner` into a one-cell grid. `.hero-copy` and `.hero-controls` share that cell. The controls are no longer absolutely positioned (`position: static`). They sit at the bottom-right (`align-self: end; justify-self: end`), so the pause button is on the same line as Shop Products / View Specials. A `margin-bottom: 8px` centres the 40px pause button on the 56px CTA buttons. The progress bar stays directly above the pause button.
+  - [x] At 800px and below the existing absolute bottom-right positioning is unchanged, because there is no room beside the full-width buttons. The React homepage (`index.tsx`) doesn't use the modifier class, so it is unaffected.
+  - [x] Verification: headless Chrome screenshots at 1440×900 and 900×800 show the pause button centred on the CTA row and the controls aligned with the container's right edge. They don't overlap the buttons.
+
+- [x] **Standalone homepage hero title sizing (2026-12-08)**:
+  - [x] `eskort-homepage-new/index.html`: the hero `<h1 id="hero-title">` now has a `hero-title-compact` modifier class.
+  - [x] `eskort-homepage-new/styles.css`: "Serious About Flavour" (`.hero h1.hero-title-compact span`) is smaller and always on one line (`white-space: nowrap`). It is `clamp(28px, 3.5vw, 54px)` on desktop (was `clamp(44px, 5.4vw, 78px)`) and `clamp(24px, 7vw, 32px)` at ≤640px.
+  - [x] The squiggle under "Proudly Local" (`.hero .hero-title-compact .title-squiggle`) is about 30% smaller: `clamp(84px, 7.5vw, 118px)` on desktop (was `clamp(126px, 11vw, 172px)`), `clamp(64px, 20vw, 88px)` at ≤640px (was `clamp(90px, 28vw, 126px)`) and 62px at ≤390px (was 88px).
+  - [x] Correction: the earlier note that "Proudly Local" matched the "Serious About Flavour" size was never applied in `styles.css`. Until the fix below it still used the shared script sizes: `clamp(57px, 6.5vw, 94px)` on desktop, `clamp(58px, 17vw, 76px)` at ≤640px and 55px at ≤390px.
+  - [x] Fix: the hero description ("Crackling bacon…") was showing in capitals. The hero `<h1>` in `eskort-homepage-new/index.html` had no closing tag, so the description and buttons sat inside the heading and inherited its `text-transform: uppercase`. Added `</h1>` after the squiggle image. The description now displays in normal sentence case.
+  - [x] "Proudly Local" (`.hero h1.hero-title-compact em`) is about 12% smaller: `clamp(50px, 5.7vw, 82px)` on desktop (was `clamp(57px, 6.5vw, 94px)`), `clamp(51px, 15vw, 67px)` at ≤640px (was `clamp(58px, 17vw, 76px)`) and 48px at ≤390px (was 55px). The modifier selector's higher specificity beats the shared rules, so the React homepage is unchanged.
+  - [x] The new rules apply only to the modifier class. The shared `.hero h1 span` and `.hero .title-squiggle` rules are unchanged, so the React homepage (`index.tsx`, "From Our Table / To Yours") keeps its current sizing.
+
 - [x] **Homepage mobile categories compaction + hero controls (2026-11-10)**:
   - [x] New `@media (max-width: 640px)` block at the end of `eskort-homepage-new/styles.css`. Tablet (641–800px) and desktop are unchanged.
   - [x] Categories: title is 30px/42px (was 37px/53px), category images are 78px wide (was 105px), labels are 15px (was 19px) with a 6px top margin, and the label arrows are 7×11px.
